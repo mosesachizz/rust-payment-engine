@@ -1,6 +1,6 @@
 # Rust Payment Engine
 
-Production-grade credit card transaction processing in Rust with strong consistency controls, idempotency, double-entry accounting, fraud checks, async retries, dead-letter handling, and observability.
+Production-grade credit card transaction processing system in Rust with strong consistency controls, idempotency, double-entry accounting, fraud checks, async retries, dead-letter handling, and observability.
 
 ## Features
 
